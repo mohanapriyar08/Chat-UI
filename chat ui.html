@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Chat UI</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .chat-container {
+      width: 360px;
+      height: 520px;
+      background: #111827;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .chat-header {
+      background: #4f46e5;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+    }
+    .profile-img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .profile-info h4 {
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+    .profile-info span {
+      font-size: 12px;
+      opacity: 0.8;
+    }
+    .chat-body {
+      flex: 1;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+      background: #1f2933;
+    }
+    .message {
+      max-width: 75%;
+      padding: 10px 14px;
+      font-size: 14px;
+      border-radius: 10px;
+      line-height: 1.4;
+    }
+    .received {
+      background: #374151;
+      color: #f9fafb;
+      align-self: flex-start;
+      border-bottom-left-radius: 2px;
+    }
+    .sent {
+      background: #4f46e5;
+      color: white;
+      align-self: flex-end;
+      border-bottom-right-radius: 2px;
+    }
+    .chat-footer {
+      display: flex;
+      gap: 8px;
+      padding: 10px;
+      background: #dee7f9;
+      border-top: 1px solid #374151;
+    }
+    .chat-footer input {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+    .chat-footer button {
+      background: #4f46e5;
+      border: none;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .chat-footer button:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <img src="https://i.pinimg.com/736x/dd/cc/1e/ddcc1e5c98cf8b45e507a222ab63537c.jpg" alt="Profile" class="profile-img">
+      <div class="profile-info">
+        <h4>Priya💫💫💫💫</h4>
+        <span>Online</span>
+      </div>
+    </div>
+    <div class="chat-body">
+      <div class="message received">Hi Priya! How are you?</div>
+      <div class="message sent">I'm fine, thank you.How about you?</div>
+      <div class="message received">I'm doing well too.</div>
+      <div class="message sent">That's great to hear!🤩</div>
+    </div>
+    <div class="chat-footer">
+      <input type="text" placeholder="Type a message...">
+      <button>Send</button>
+    </div>
+  </div>
+</body>
+</html>
